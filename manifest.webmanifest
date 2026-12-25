@@ -1,0 +1,38 @@
+{
+ "name": "Arduino Lab",
+ "short_name": "Arduino Lab",
+ "description": "Бесплатная игра для детей: собирай настоящие схемы на Arduino, пиши код блоками или на C++ и строй первого робота. Сделала команда NYAN CAT #33030, Алматы.",
+ "lang": "ru",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#1F9A92",
+ "theme_color": "#1F9A92",
+ "categories": [
+  "education",
+  "games",
+  "kids"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
