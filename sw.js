@@ -1,5 +1,5 @@
 /* Arduino Lab: игра открывается и без интернета. Сначала пробуем свежую версию с сайта, не вышло за 4 секунды: берём сохранённую. */
-const CACHE = 'arduino-lab-711df0aefc';
+const CACHE = 'arduino-lab-baa7231705';
 const FILES = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const HOME = new URL('./', self.location).href;
 
